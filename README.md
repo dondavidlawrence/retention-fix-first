@@ -2,6 +2,10 @@
 
 **[Try the demo](https://donalddlawrence.com/fix-first-demo.html)** — Compare fictional terminal and route-group retention patterns to identify operational issues worth investigating.
 
+![Fix First demo screenshot: fictional South terminal shows turnover and route-group home-time issues.](docs/live-demo-screenshot-2026-12-22.jpg)
+
+*Live demo screenshot: simulated terminal and route-group data, not individual driver predictions or evidence of causation.*
+
 Two terminals lose drivers at about the same rate for different reasons. This demo shows an operations manager which problem to fix first at each one, using route-group numbers, never a list of drivers.
 
 ```
@@ -100,5 +104,3 @@ fix_first/
 tests/          13 checks, including that small groups stay hidden and no driver is named
 docs/           the sample run
 ```
-
-<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/1414bf3e-9618-4d69-bf6b-e984618154ad" />
