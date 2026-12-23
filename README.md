@@ -100,3 +100,5 @@ fix_first/
 tests/          13 checks, including that small groups stay hidden and no driver is named
 docs/           the sample run
 ```
+
+<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/1414bf3e-9618-4d69-bf6b-e984618154ad" />
