@@ -1,5 +1,7 @@
 # Fix First
 
+**[Try the demo](https://donalddlawrence.com/fix-first-demo.html)** — Compare fictional terminal and route-group retention patterns to identify operational issues worth investigating.
+
 Two terminals lose drivers at about the same rate for different reasons. This demo shows an operations manager which problem to fix first at each one, using route-group numbers, never a list of drivers.
 
 ```
